@@ -1,0 +1,79 @@
+    body {
+      margin: 0;
+      font-family: Kristen ITC;
+      background-color: antiquewhite;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #111;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    /* BANNER */
+    .banner {
+      height: 300px;
+      background: url('images/banner.jpg') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* PORTFOLIO */
+    .portfolio {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      width: 150px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 30px;
+    }
+
+    .burger {
+        background: url('images/burger.png') center/cover;
+    }
+
+    .pizza {
+        background: url('images/pizza.png') center/cover;
+    }
+
+    .seafood {
+        background: url('images/seafood.png') center/cover;
+    }
+
+    /* SOCIAL */
+    .social a {
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
